@@ -7,7 +7,9 @@
 4. I am a Sky: Children of the Light veteran player. <br>
 </p>
 
-`Discord: 3xazm` • `Steam: 3xazm 元星` • `Roblox: 3xazm`
+![Discord](https://img.shields.io/badge/Discord-3xazm-5865F2?style=flat-square&logo=discord&logoColor=white)
+![Steam](https://img.shields.io/badge/Steam-3xazm%20%E5%85%83%E6%98%9F-000000?style=flat-square&logo=steam&logoColor=white)
+![Roblox](https://img.shields.io/badge/Roblox-3xazm-00A2FF?style=flat-square&logo=roblox&logoColor=white)
 
 ---
 
