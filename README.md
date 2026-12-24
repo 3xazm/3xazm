@@ -48,11 +48,16 @@
 
 :stars: Stats-and-Language:
 <br><br>
-<picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-ouuan.vercel.app/api?username=3xazm&theme=dark&show_icons=true">
-    <img width="50%" src="https://github-readme-stats-ouuan.vercel.app/api?username=ouuan&show_icons=true">
-</picture>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=3xazm&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact) 
+<p align="left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=3xazm&show_icons=true&theme=tokyonight&hide_border=true">
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=3xazm&show_icons=true&hide_border=true">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=3xazm&layout=compact&theme=tokyonight&hide_border=true">
+    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=3xazm&layout=compact&hide_border=true">
+  </picture>
+</p>
 
 :star: Here are some projects that I'm working on:
 - [BodycamToolBox-zhCN-V2](https://github.com/3xazm/BodycamToolBox-zhCN-V2)
