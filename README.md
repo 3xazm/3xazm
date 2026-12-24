@@ -1,21 +1,21 @@
 # Hi there 👋
 
 <p>
-1.I'm is 3xazm (18 y.o), Welcome to my page! 😎 </br> 
-2.I am currently a software engineer, also Unreal-Engine Games Localization Author. </br> 
-3.I am Speaks both Chinese and Spanish, english no good :) </br> 
-4.I am Is sky-children-of-light veteran player </br> 
+1. I'm 3xazm (18 y.o.). Welcome to my page! 😎 <br>
+2. I am currently a software engineer and an Unreal Engine Games Localization Author. <br>
+3. I speak both Chinese and Spanish (English not so good :). <br>
+4. I am a Sky: Children of the Light veteran player. <br>
 </p>
 
-[discord: 3xazm] - [steam: 3xazm 元星]
+`Discord: 3xazm` • `Steam: 3xazm 元星` • `Roblox: 3xazm`
 
-:page_with_curl: I'm currently learning:
-<br><br>
+---
+
+### :page_with_curl: I'm currently learning:
 ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white)
 ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
 
-:trophy: My teck stack:
-<br><br>
+### :trophy: My tech stack:
 ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) 
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) 
 ![Lua](https://img.shields.io/badge/lua-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=white) 
@@ -23,8 +23,7 @@
 ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) 
 ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 
-:leaves: Tools Platform:
-<br><br>
+### :leaves: Tools & Platforms:
 ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) 
 ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
 ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black) 
@@ -36,8 +35,7 @@
 ![Krita](https://img.shields.io/badge/Krita-203759?style=for-the-badge&logo=krita&logoColor=EEF37B)
 ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
 
-:video_game: Games Platform:
-<br><br>
+### :video_game: Game Platforms:
 ![Roblox](https://img.shields.io/badge/Roblox-%230a0b0b.svg?style=for-the-badge&logo=Roblox&logoColor=white)
 ![Roblox Studio](https://img.shields.io/badge/roblox%20studio-%2300A2FF.svg?style=for-the-badge&logo=robloxstudio&logoColor=white)
 ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white) 
@@ -46,8 +44,9 @@
 ![Unreal Engine](https://img.shields.io/badge/unrealengine-%23313131.svg?style=for-the-badge&logo=unrealengine&logoColor=white) 
 ![Xbox](https://img.shields.io/badge/xbox-%23107C10.svg?style=for-the-badge&logo=xbox&logoColor=white) 
 
-:stars: Stats-and-Language:
-<br><br>
+---
+
+### :stars: Stats & Languages:
 <p align="left">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=3xazm&show_icons=true&theme=tokyonight&hide_border=true">
@@ -59,9 +58,7 @@
   </picture>
 </p>
 
-:star: Here are some projects that I'm working on:
+### :star: Projects I'm working on:
 - [BodycamToolBox-zhCN-V2](https://github.com/3xazm/BodycamToolBox-zhCN-V2)
 - [BodycamToolBox-zhCN-V3](https://github.com/3xazm/BodycamToolBox-zhCN-V3)
 - [BG-Talents](https://github.com/AlVAR-4/BG-Talents)
-
-
