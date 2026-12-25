@@ -3,8 +3,11 @@
 <p>
 1. I'm 3xazm (18 y.o.). Welcome to my page! 😎 <br>
 2. I am currently a software engineer and an Unreal Engine Games Localization Author. <br>
-3. I speak both Chinese and Spanish (English not so good :). <br>
-4. I am a Sky: Children of the Light veteran player. <br>
+3. I am a Sky: Children of the Light veteran player. <br>
+4. Languages I speak: <br>
+&nbsp;&nbsp;&nbsp;&nbsp;• <b>Chinese (Native):</b> Fluent; comfortable reading technical docs about programming, the internet, and more. <br>
+&nbsp;&nbsp;&nbsp;&nbsp;• <b>Spanish:</b> Everyday communication. <br>
+&nbsp;&nbsp;&nbsp;&nbsp;• <b>English:</b> Basic everyday communication. <br>
 </p>
 
 [![Discord](https://img.shields.io/badge/Discord-3xazm-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/5YpEq956Z)
